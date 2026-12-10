@@ -1,5 +1,7 @@
 # MSHV UAPI Test Suite
 
+> This repository has been archived and integrated into [virt-villain](https://github.com/weltling/virt-villain). Please use that repository for further development and updates.
+
 Linux MSHV UAPI tests for partition lifecycle and virtual processor operations.
 The suite uses
 [Virtio Villain](https://github.com/weltling/virtio-villain)
